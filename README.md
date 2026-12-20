@@ -4,7 +4,7 @@
 
 Giggin' Paid is a gig driver earnings tracker app for rideshare and delivery drivers: your pay, miles and goals in one place, with every app added into one total. It is Gavin Brooks's own app, built by Paddock20.
 
-<p align="center"><img src="assets/badges/progressive-web-app.svg" alt="Progressive web app" height="28"> <img src="assets/badges/screenshot-reader.svg" alt="Screenshot reader" height="28"> <img src="assets/badges/weather.svg" alt="Weather" height="28"> <img src="assets/badges/maps.svg" alt="Maps" height="28"></p>
+<p align="center"><img src="assets/badges/progressive-web-app.svg" alt="Progressive web app" height="32"> <img src="assets/badges/screenshot-reader.svg" alt="Screenshot reader" height="32"> <img src="assets/badges/weather.svg" alt="Weather" height="32"> <img src="assets/badges/maps.svg" alt="Maps" height="32"></p>
 
 <h3><img src="assets/head-before-now.png" alt="Before and now" width="100%"></h3>
 
@@ -25,7 +25,7 @@ Giggin' Paid is a gig driver earnings tracker app for rideshare and delivery dri
 
 <table>
 <tr><td width="30%" valign="top"><b>Every app, one total</b></td><td valign="top">Pay from each gig app adds into a single number for the day.</td></tr>
-<tr><td width="30%" valign="top"><b>Screenshot your trips</b></td><td valign="top">Pay and miles are read for you from a screenshot, a PDF or a screen recording, then checked before saving.</td></tr>
+<tr><td width="30%" valign="top"><b>Screenshot your trips</b></td><td valign="top">Pay and miles are read for you from screenshots, PDFs or a screen recording, and the numbers fill in.</td></tr>
 <tr><td width="30%" valign="top"><b>See what you kept</b></td><td valign="top">Car costs come off the top, and the day shows where today&#x27;s pay goes: tax reserve, car care, bills and what is yours to spend.</td></tr>
 <tr><td width="30%" valign="top"><b>Know what is left</b></td><td valign="top">A goal in dollars and in trips, such as $52 to go, about 4 trips. Trips left use your own pay for that day and hour.</td></tr>
 <tr><td width="30%" valign="top"><b>Day recap and share</b></td><td valign="top">Each closed day shows trips, miles and pay, and can be shared.</td></tr>
