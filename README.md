@@ -64,7 +64,7 @@ Giggin' Paid is a gig driver earnings tracker app for rideshare and delivery dri
 
 <p align="center"><img src="assets/built-with.png" alt="Built with: Progressive web app, Photo and screenshot reader, Weather and maps, Goals and reports" width="100%"></p>
 
-Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com).
+Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com). See [website development services](https://paddock20.com/website-development).
 
 ---
 
